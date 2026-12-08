@@ -1,7 +1,7 @@
 class Wqr < Formula
   desc "Generate a QR code for your WiFi network"
   homepage "https://github.com/zain-ahmed0/WiFiQRCodeGenerator"
-  version "1.0.6"
+  version "1.0.7"
 
   on_macos do
     if Hardware::CPU.arm?
